@@ -1,0 +1,23 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python cache & build artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+dist/
+build/
+*.spec
+
+# Test & local output folders
+test_workspace/
+output/
+demo/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
